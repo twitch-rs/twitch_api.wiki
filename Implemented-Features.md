@@ -74,11 +74,11 @@
 
 | Endpoint      |                                          |                                                                                                                                                                    |
 | :------------ | :--------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 🔨 Create Custom Rewards | `POST https://api.twitch.tv/helix/channel_points/custom_rewards` | <!--[![docs-rs]](https://docs.rs/twitch_api2/*/twitch_api2/helix/points/create_custom_rewards)--> [![twitch-reference]](https://dev.twitch.tv/docs/api/reference#create-custom-rewards) |
-| 🔨 Delete Custom Rewards | `DELETE https://api.twitch.tv/helix/channel_points/custom_rewards` | <!--[![docs-rs]](https://docs.rs/twitch_api2/*/twitch_api2/helix/points/delete_custom_rewards)--> [![twitch-reference]](https://dev.twitch.tv/docs/api/reference#delete-custom-reward) |
-| 🔨 Get Custom Reward | `GET https://api.twitch.tv/helix/channel_points/custom_rewards` | <!--[![docs-rs]](https://docs.rs/twitch_api2/*/twitch_api2/helix/points/get_custom_reward)--> [![twitch-reference]](https://dev.twitch.tv/docs/api/reference#get-custom-reward) |
+| ✔ Create Custom Rewards | `POST https://api.twitch.tv/helix/channel_points/custom_rewards` | [![docs-rs]](https://docs.rs/twitch_api2/*/twitch_api2/helix/points/create_custom_rewards) [![twitch-reference]](https://dev.twitch.tv/docs/api/reference#create-custom-rewards) |
+| ✔ Delete Custom Rewards | `DELETE https://api.twitch.tv/helix/channel_points/custom_rewards` | [![docs-rs]](https://docs.rs/twitch_api2/*/twitch_api2/helix/points/delete_custom_rewards) [![twitch-reference]](https://dev.twitch.tv/docs/api/reference#delete-custom-reward) |
+| ✔ Get Custom Reward | `GET https://api.twitch.tv/helix/channel_points/custom_rewards` | [![docs-rs]](https://docs.rs/twitch_api2/*/twitch_api2/helix/points/get_custom_reward) [![twitch-reference]](https://dev.twitch.tv/docs/api/reference#get-custom-reward) |
 | ✔ Get Custom Reward Redemption | `GET https://api.twitch.tv/helix/channel_points/custom_rewards/redemptions` | [![docs-rs]](https://docs.rs/twitch_api2/*/twitch_api2/helix/points/get_custom_reward_redemption) [![twitch-reference]](https://dev.twitch.tv/docs/api/reference#get-custom-reward-redemption) |
-| 🔨 Update Custom Reward | `PATCH https://api.twitch.tv/helix/channel_points/custom_rewards` | <!--[![docs-rs]](https://docs.rs/twitch_api2/*/twitch_api2/helix/points/update_custom_reward)--> [![twitch-reference]](https://dev.twitch.tv/docs/api/reference#update-custom-reward) |
+| ✔ Update Custom Reward | `PATCH https://api.twitch.tv/helix/channel_points/custom_rewards` | [![docs-rs]](https://docs.rs/twitch_api2/*/twitch_api2/helix/points/update_custom_reward) [![twitch-reference]](https://dev.twitch.tv/docs/api/reference#update-custom-reward) |
 | ✔ Update Redemption Status | `PATCH https://api.twitch.tv/helix/channel_points/custom_rewards/redemptions` | [![docs-rs]](https://docs.rs/twitch_api2/*/twitch_api2/helix/points/update_redemption_status) [![twitch-reference]](https://dev.twitch.tv/docs/api/reference#update-redemption-status) |
 
 
@@ -133,7 +133,7 @@
 | 🔨 Create Stream Marker | `POST https://api.twitch.tv/helix/streams/markers` | <!--[![docs-rs]](https://docs.rs/twitch_api2/*/twitch_api2/helix/streams/create_stream_marker)--> [![twitch-reference]](https://dev.twitch.tv/docs/api/reference#create-stream-marker) |
 | 🔨 Get Stream Markers   | `GET https://api.twitch.tv/helix/streams/markers`  | <!--[![docs-rs]](https://docs.rs/twitch_api2/*/twitch_api2/helix/streams/get_stream_markers)--> [![twitch-reference]](https://dev.twitch.tv/docs/api/reference#get-stream-markers)     |
 | ✔ Get Stream Tags      | `GET https://api.twitch.tv/helix/streams/tags`     | [![docs-rs]](https://docs.rs/twitch_api2/*/twitch_api2/helix/streams/get_stream_tags) [![twitch-reference]](https://dev.twitch.tv/docs/api/reference#get-stream-tags)                  |
-| 🔨 Replace Stream Tags  | `PUT https://api.twitch.tv/helix/streams/tags`     | <!--[![docs-rs]](https://docs.rs/twitch_api2/*/twitch_api2/helix/streams/replace_stream_tags)--> [![twitch-reference]](https://dev.twitch.tv/docs/api/reference#replace-stream-tags)   |
+| ✔ Replace Stream Tags  | `PUT https://api.twitch.tv/helix/streams/tags`     | [![docs-rs]](https://docs.rs/twitch_api2/*/twitch_api2/helix/streams/replace_stream_tags) [![twitch-reference]](https://dev.twitch.tv/docs/api/reference#replace-stream-tags)   |
 
 
 #### Subscriptions
