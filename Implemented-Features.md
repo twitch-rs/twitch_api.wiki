@@ -2,6 +2,9 @@
 ## Implemented endpoints
 
 - [Implemented endpoints](#implemented-endpoints)
+
+  This page is not complete, more endpoints have been implemented
+
   - [Helix](#helix)
     - [Moderation](#moderation)
     - [Channels](#channels)
